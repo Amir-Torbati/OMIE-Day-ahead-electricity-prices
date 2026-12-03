@@ -5,38 +5,38 @@
     "PT"
   ],
   "counts": {
-    "omie_15min": 82184,
-    "omie_hourly": 68736,
-    "omie_native": 130374
+    "omie_15min": 82568,
+    "omie_hourly": 68832,
+    "omie_native": 130758
   },
-  "delivery_days": 1432,
+  "delivery_days": 1434,
   "files": {
     "omie_15min.parquet": {
-      "bytes": 759592,
-      "sha256": "dc25d0c069833f133615520952683c4db1c68f22effe9e6f08fac1fee7bde79d"
+      "bytes": 763431,
+      "sha256": "17cf15d66e7ecc63b612926db54c076698a77e7fa0e2a794ce2e858265ac93cd"
     },
     "omie_hourly.parquet": {
-      "bytes": 669989,
-      "sha256": "ddd37a2dc2616d02287cf07a17331203c69f3b76d824af4ba5ec0cedeebe21f6"
+      "bytes": 671028,
+      "sha256": "c81ceb5f19de15b6e89959bc30e79c3e17c91d7c60fb1f7b086947a265672196"
     },
     "omie_native.parquet": {
-      "bytes": 1157647,
-      "sha256": "8da9bc6fcd9ff640c7d4e0ee49f58f8a2e5654e3a8db019340a500652dbf4189"
+      "bytes": 1160801,
+      "sha256": "dd8f27ea36d3e126247a51477ebe5d32a4da9aa5e8dfd70f8e8a165be2071972"
     },
     "omie_prices.duckdb": {
-      "bytes": 6303744,
-      "sha256": "74d6ee8552d34b35790ed221a22f4d40eba629493056c7c77e0932c5424a4303"
+      "bytes": 6041600,
+      "sha256": "8cd71ba47f3ab061af4ef8955dd059ee54c8fd1610dac7b126d6c4dccea5fa4a"
     }
   },
   "first_day": "2023-01-01",
-  "last_day": "2026-12-02",
+  "last_day": "2026-12-04",
   "qa": {
     "duplicate_keys": 0,
     "missing_days": [],
     "null_prices": 0
   },
   "revision_policy": "Highest version present; scheduled refresh probes .1 and .2 for latest 3 delivery dates",
-  "source_fingerprint": "0e9e76e1c44b401271e79d5b08bc00e5911a51630131dd83b9ffa1b8a8124e5e",
+  "source_fingerprint": "2f3ea01e3376aecc14e982b6d2665c0ecad6783d4c519e96ab1fa5a24ff47f8f",
   "sources": [
     {
       "file": "marginalpdbc_20230101.1",
@@ -5765,6 +5765,14 @@
     {
       "file": "marginalpdbc_20261202.1",
       "sha256": "60650b690d74d65c9381836e89f745930df859d4ed2357eeb58171dec4146628"
+    },
+    {
+      "file": "marginalpdbc_20261203.1",
+      "sha256": "0205ef4290dec2c6ed66208e60395fc41c9d1b2526517b6c3a890b535691ab51"
+    },
+    {
+      "file": "marginalpdbc_20261204.1",
+      "sha256": "3c6ddd63da77c231478e45c456973f324a84ae2027a8adb8494d5a6accc860ce"
     }
   ],
   "status": "complete",
