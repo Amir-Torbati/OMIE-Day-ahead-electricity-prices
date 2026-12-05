@@ -3700,5 +3700,53 @@
     },
     "retrieved_at": "2026-12-04T08:57:52.419181+00:00",
     "sha256": "a2a09ad543f2d5419fd3e3059dc4b9438a21d97e79ebd3515a83ce8871f5755b"
+  },
+  "marginalpibc_2026120401.1": {
+    "key": "raw/marginalpibc_2026120401.1.64a16cf12e0841396a6327b42d570fd4801f76e606b914bb4b10e10ff75e1b52.gz",
+    "qa": {
+      "horizons": {},
+      "internal_missing_periods": 0,
+      "rows": 0,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "empty_source_file"
+    },
+    "retrieved_at": "2026-12-05T03:41:02.729124+00:00",
+    "sha256": "64a16cf12e0841396a6327b42d570fd4801f76e606b914bb4b10e10ff75e1b52"
+  },
+  "marginalpibc_2026120402.1": {
+    "key": "raw/marginalpibc_2026120402.1.de8cbf3586e1bcb8304a33974df0a09feb6d89291ea8e4295cab0aeabd3eec5b.gz",
+    "qa": {
+      "horizons": {
+        "2026-12-04": {
+          "first_period": 1,
+          "last_period": 96,
+          "periods": 96
+        }
+      },
+      "internal_missing_periods": 0,
+      "rows": 192,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "validated_published_horizon"
+    },
+    "retrieved_at": "2026-12-05T03:41:04.185597+00:00",
+    "sha256": "de8cbf3586e1bcb8304a33974df0a09feb6d89291ea8e4295cab0aeabd3eec5b"
+  },
+  "marginalpibc_2026120403.1": {
+    "key": "raw/marginalpibc_2026120403.1.9ae82715de6a1ca4eb4328ed66c73ea2c0feabf62f6dd8d25160e549837d469e.gz",
+    "qa": {
+      "horizons": {
+        "2026-12-04": {
+          "first_period": 49,
+          "last_period": 96,
+          "periods": 48
+        }
+      },
+      "internal_missing_periods": 0,
+      "rows": 96,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "validated_published_horizon"
+    },
+    "retrieved_at": "2026-12-05T03:41:05.729219+00:00",
+    "sha256": "9ae82715de6a1ca4eb4328ed66c73ea2c0feabf62f6dd8d25160e549837d469e"
   }
 }
