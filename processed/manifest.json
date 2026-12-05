@@ -5,38 +5,38 @@
     "PT"
   ],
   "counts": {
-    "omie_15min": 82760,
-    "omie_hourly": 68880,
-    "omie_native": 130950
+    "omie_15min": 82952,
+    "omie_hourly": 68928,
+    "omie_native": 131142
   },
-  "delivery_days": 1435,
+  "delivery_days": 1436,
   "files": {
     "omie_15min.parquet": {
-      "bytes": 764589,
-      "sha256": "e0edc29432bbfd024096b8aad8c040c7d65932056431cbd344069a0c8a416771"
+      "bytes": 766283,
+      "sha256": "bcff74b335b778829ef5c4de9bcbdc4a56c2da9b573449bb2fc2229215d7c146"
     },
     "omie_hourly.parquet": {
-      "bytes": 671521,
-      "sha256": "86031026cf1c7c1d97497a25ac04485002d791027a7d4ba5e060e16a7609b2e0"
+      "bytes": 672023,
+      "sha256": "599fe1108cb6eb56536f9039126c6273e488151e778d56e1f14df00c50bbb07b"
     },
     "omie_native.parquet": {
-      "bytes": 1162342,
-      "sha256": "32bc74d05da514c776e6faa2fc94a29947767039e364a3c5917f1f5f281a7d18"
+      "bytes": 1164846,
+      "sha256": "acc27555367961321420c4fcf2d9d92533ec6bc90e970bc12529daaed1bf6aa3"
     },
     "omie_prices.duckdb": {
-      "bytes": 6041600,
-      "sha256": "577d01ed77933c614d5812018c67dd4aa7071637b7e109b8ecf0e55cdba5a920"
+      "bytes": 6303744,
+      "sha256": "fb64d802d9d3c94c2700fe61d152471aba08085e1a1fe805ff15ee18c8fdd541"
     }
   },
   "first_day": "2023-01-01",
-  "last_day": "2026-12-05",
+  "last_day": "2026-12-06",
   "qa": {
     "duplicate_keys": 0,
     "missing_days": [],
     "null_prices": 0
   },
   "revision_policy": "Highest version present; scheduled refresh probes .1 and .2 for latest 3 delivery dates",
-  "source_fingerprint": "5297b01d289ea108c59850c1120f51f2096a4d8f271a96f5747cfc94d6dc33c7",
+  "source_fingerprint": "760b3ef870042318e04df3d8677c1c5f53387fadf68de55aa21f571591be4b03",
   "sources": [
     {
       "file": "marginalpdbc_20230101.1",
@@ -5777,6 +5777,10 @@
     {
       "file": "marginalpdbc_20261205.1",
       "sha256": "05a42bf346c26cb9444c445390c2682b844baf4e536851e808207a23b03c1cda"
+    },
+    {
+      "file": "marginalpdbc_20261206.1",
+      "sha256": "38b42108e0bc815162be77a796c17926b05a69f47a892cdcf431c6096a609c3f"
     }
   ],
   "status": "complete",
