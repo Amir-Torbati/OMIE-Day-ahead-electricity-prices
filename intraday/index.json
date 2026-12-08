@@ -3856,5 +3856,59 @@
     },
     "retrieved_at": "2026-12-07T03:36:14.320799+00:00",
     "sha256": "f2b3aa7c182fce22a63f484fa80e372bb52ae0eb7e2491ff83fb9a2ed7e712b6"
+  },
+  "marginalpibc_2026120701.1": {
+    "key": "raw/marginalpibc_2026120701.1.9e791e5590717f8d65a3590b9fcee8f94fb063cc4f01c01f9ddc63f43c76c0a5.gz",
+    "qa": {
+      "horizons": {
+        "2026-12-07": {
+          "first_period": 1,
+          "last_period": 96,
+          "periods": 96
+        }
+      },
+      "internal_missing_periods": 0,
+      "rows": 192,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "validated_published_horizon"
+    },
+    "retrieved_at": "2026-12-08T02:17:56.114055+00:00",
+    "sha256": "9e791e5590717f8d65a3590b9fcee8f94fb063cc4f01c01f9ddc63f43c76c0a5"
+  },
+  "marginalpibc_2026120702.1": {
+    "key": "raw/marginalpibc_2026120702.1.455e9cf75689cc16967eae576e6a265b01eca14c8f38e13ca1d78287de35467d.gz",
+    "qa": {
+      "horizons": {
+        "2026-12-07": {
+          "first_period": 1,
+          "last_period": 96,
+          "periods": 96
+        }
+      },
+      "internal_missing_periods": 0,
+      "rows": 192,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "validated_published_horizon"
+    },
+    "retrieved_at": "2026-12-08T02:17:57.407591+00:00",
+    "sha256": "455e9cf75689cc16967eae576e6a265b01eca14c8f38e13ca1d78287de35467d"
+  },
+  "marginalpibc_2026120703.1": {
+    "key": "raw/marginalpibc_2026120703.1.36b4b0b1fc7cd3c3fdba196b293c020d909fb9a679c9cd6906e19927fdbdb2f7.gz",
+    "qa": {
+      "horizons": {
+        "2026-12-07": {
+          "first_period": 49,
+          "last_period": 96,
+          "periods": 48
+        }
+      },
+      "internal_missing_periods": 0,
+      "rows": 96,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "validated_published_horizon"
+    },
+    "retrieved_at": "2026-12-08T02:17:58.705211+00:00",
+    "sha256": "36b4b0b1fc7cd3c3fdba196b293c020d909fb9a679c9cd6906e19927fdbdb2f7"
   }
 }
