@@ -3910,5 +3910,113 @@
     },
     "retrieved_at": "2026-12-08T02:17:58.705211+00:00",
     "sha256": "36b4b0b1fc7cd3c3fdba196b293c020d909fb9a679c9cd6906e19927fdbdb2f7"
+  },
+  "marginalpibc_2026120801.1": {
+    "key": "raw/marginalpibc_2026120801.1.cac927351eeb699afea0d05f2924cf45b0f0a0b7f9b98ec9edf72eb0edc7bf41.gz",
+    "qa": {
+      "horizons": {
+        "2026-12-08": {
+          "first_period": 1,
+          "last_period": 96,
+          "periods": 96
+        }
+      },
+      "internal_missing_periods": 0,
+      "rows": 192,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "validated_published_horizon"
+    },
+    "retrieved_at": "2026-12-10T03:19:02.162275+00:00",
+    "sha256": "cac927351eeb699afea0d05f2924cf45b0f0a0b7f9b98ec9edf72eb0edc7bf41"
+  },
+  "marginalpibc_2026120802.1": {
+    "key": "raw/marginalpibc_2026120802.1.6babef3977c7bb527405035d5020118b3e29b41e20f1ac61cd194d1a56f3d2ed.gz",
+    "qa": {
+      "horizons": {
+        "2026-12-08": {
+          "first_period": 1,
+          "last_period": 96,
+          "periods": 96
+        }
+      },
+      "internal_missing_periods": 0,
+      "rows": 192,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "validated_published_horizon"
+    },
+    "retrieved_at": "2026-12-10T03:19:03.948716+00:00",
+    "sha256": "6babef3977c7bb527405035d5020118b3e29b41e20f1ac61cd194d1a56f3d2ed"
+  },
+  "marginalpibc_2026120803.1": {
+    "key": "raw/marginalpibc_2026120803.1.8069098def9d436e1178c607199b8b7403a1beec6e1af0ecfe353af8a8f16549.gz",
+    "qa": {
+      "horizons": {
+        "2026-12-08": {
+          "first_period": 49,
+          "last_period": 96,
+          "periods": 48
+        }
+      },
+      "internal_missing_periods": 0,
+      "rows": 96,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "validated_published_horizon"
+    },
+    "retrieved_at": "2026-12-10T03:19:05.756295+00:00",
+    "sha256": "8069098def9d436e1178c607199b8b7403a1beec6e1af0ecfe353af8a8f16549"
+  },
+  "marginalpibc_2026120901.1": {
+    "key": "raw/marginalpibc_2026120901.1.824febbee1f758f4ccfc6a7f56463848baf7dd376bae06b866efd36eeba73e2b.gz",
+    "qa": {
+      "horizons": {
+        "2026-12-09": {
+          "first_period": 1,
+          "last_period": 96,
+          "periods": 96
+        }
+      },
+      "internal_missing_periods": 0,
+      "rows": 192,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "validated_published_horizon"
+    },
+    "retrieved_at": "2026-12-10T03:19:07.487424+00:00",
+    "sha256": "824febbee1f758f4ccfc6a7f56463848baf7dd376bae06b866efd36eeba73e2b"
+  },
+  "marginalpibc_2026120902.1": {
+    "key": "raw/marginalpibc_2026120902.1.69d7303305dcdb462a946b8742895132d9744bda70141500455390f151e93aef.gz",
+    "qa": {
+      "horizons": {
+        "2026-12-09": {
+          "first_period": 1,
+          "last_period": 96,
+          "periods": 96
+        }
+      },
+      "internal_missing_periods": 0,
+      "rows": 192,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "validated_published_horizon"
+    },
+    "retrieved_at": "2026-12-10T03:19:09.178015+00:00",
+    "sha256": "69d7303305dcdb462a946b8742895132d9744bda70141500455390f151e93aef"
+  },
+  "marginalpibc_2026120903.1": {
+    "key": "raw/marginalpibc_2026120903.1.9334fab6e090bc7946cb5dfa49cbf37ce654c3aa2865e6e4500f781fe00f32b4.gz",
+    "qa": {
+      "horizons": {
+        "2026-12-09": {
+          "first_period": 49,
+          "last_period": 96,
+          "periods": 48
+        }
+      },
+      "internal_missing_periods": 0,
+      "rows": 96,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "validated_published_horizon"
+    },
+    "retrieved_at": "2026-12-10T03:19:10.907520+00:00",
+    "sha256": "9334fab6e090bc7946cb5dfa49cbf37ce654c3aa2865e6e4500f781fe00f32b4"
   }
 }
