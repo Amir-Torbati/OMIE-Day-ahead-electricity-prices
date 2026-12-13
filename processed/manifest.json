@@ -5,38 +5,38 @@
     "PT"
   ],
   "counts": {
-    "omie_15min": 84104,
-    "omie_hourly": 69216,
-    "omie_native": 132294
+    "omie_15min": 84296,
+    "omie_hourly": 69264,
+    "omie_native": 132486
   },
-  "delivery_days": 1442,
+  "delivery_days": 1443,
   "files": {
     "omie_15min.parquet": {
-      "bytes": 774996,
-      "sha256": "848479cb29f64ef01dd3f3d1daee5b0c1d627a7e4ad8fca3acb9e3068c9dea17"
+      "bytes": 776430,
+      "sha256": "4709365e28d3a73f509d060434d2a675c2b70fb2a0823986f82c65384838ebb5"
     },
     "omie_hourly.parquet": {
-      "bytes": 675100,
-      "sha256": "1dc23bb7f40043aa757b597956919b572a316ea036ff0b19a43fe5e8c4ac80ad"
+      "bytes": 675607,
+      "sha256": "886412e60993b224f158361409bc660bf54ffa9338d3c157a865717ac506bb67"
     },
     "omie_native.parquet": {
-      "bytes": 1174370,
-      "sha256": "414c0c905ec4dfa5c045e1dc5470aedbb0427e53c8bcab3d3a8dc27749dadcc9"
+      "bytes": 1175900,
+      "sha256": "becbe15e10288c81bdc012529ee34a8239fca9c8efbddc12a563284726b61913"
     },
     "omie_prices.duckdb": {
       "bytes": 6303744,
-      "sha256": "84b997295f3bf03b547e8a02c8a8adb2a259131725c6c9834c5376bca24e2ae4"
+      "sha256": "b0cd4a067286f9de90d573f05ed90a41858cd29030167af4a5d76097c75674d2"
     }
   },
   "first_day": "2023-01-01",
-  "last_day": "2026-12-12",
+  "last_day": "2026-12-13",
   "qa": {
     "duplicate_keys": 0,
     "missing_days": [],
     "null_prices": 0
   },
   "revision_policy": "Highest version present; scheduled refresh probes .1 and .2 for latest 3 delivery dates",
-  "source_fingerprint": "749bf499fbd18340282ad9055a96cdc9fc3cbf3d1c5c6f338e405a42651f0c51",
+  "source_fingerprint": "f5c566c498611bed232850c898917b0de21e668099a5b2205dea0aa45c3c6d43",
   "sources": [
     {
       "file": "marginalpdbc_20230101.1",
@@ -5805,6 +5805,10 @@
     {
       "file": "marginalpdbc_20261212.1",
       "sha256": "7c313f4659d7a1afb4fb2c0f487c288bcbf0892ef7b4aa43ec7d197bf7a0d39a"
+    },
+    {
+      "file": "marginalpdbc_20261213.1",
+      "sha256": "7e5408b94315a174eb94b533f4dc68ddd772eeb8a40abb6d0ed18c343754a534"
     }
   ],
   "status": "complete",
