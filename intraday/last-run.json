@@ -157,10 +157,10 @@
       "status": "not_published_404"
     }
   ],
-  "changed_source_files": 3,
+  "changed_source_files": 0,
   "end": "2026-12-17",
   "health": {
-    "checked_at": "2026-12-16T06:00:11.900374+00:00",
+    "checked_at": "2026-12-16T21:13:53.155372+00:00",
     "completeness": "partial_or_unconfirmed",
     "empty_source_files": [
       "marginalpibc_2026100101.1",
