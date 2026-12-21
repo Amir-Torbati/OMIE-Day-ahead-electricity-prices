@@ -1,8 +1,8 @@
 {
   "market": "OMIE intraday auctions",
-  "parquet_sha256": "3bdba4d03e4f61266b2531a9ad84f68364f0609938674543894a8c575533d61e",
+  "parquet_sha256": "f5e36815145987c3ddd9ffc320cf3d45fa35934a7ef81fca76c3c6dfe3ec523b",
   "revision_policy": "Highest available file revision; same-name byte revisions retained by SHA; empty latest revisions remove older prices",
-  "rows": 39856,
+  "rows": 40336,
   "schema_version": 1,
   "sessions": [
     {
@@ -3535,6 +3535,48 @@
       "file": "marginalpibc_2026121903.1",
       "horizons": {
         "2026-12-19": {
+          "first_period": 49,
+          "last_period": 96,
+          "periods": 48
+        }
+      },
+      "internal_missing_periods": 0,
+      "rows": 96,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "validated_published_horizon"
+    },
+    {
+      "file": "marginalpibc_2026122001.1",
+      "horizons": {
+        "2026-12-20": {
+          "first_period": 1,
+          "last_period": 96,
+          "periods": 96
+        }
+      },
+      "internal_missing_periods": 0,
+      "rows": 192,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "validated_published_horizon"
+    },
+    {
+      "file": "marginalpibc_2026122002.1",
+      "horizons": {
+        "2026-12-20": {
+          "first_period": 1,
+          "last_period": 96,
+          "periods": 96
+        }
+      },
+      "internal_missing_periods": 0,
+      "rows": 192,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "validated_published_horizon"
+    },
+    {
+      "file": "marginalpibc_2026122003.1",
+      "horizons": {
+        "2026-12-20": {
           "first_period": 49,
           "last_period": 96,
           "periods": 48
