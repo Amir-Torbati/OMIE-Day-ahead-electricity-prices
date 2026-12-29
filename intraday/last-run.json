@@ -1,60 +1,6 @@
 {
   "attempts": [
     {
-      "file": "marginalpibc_2026122601.1",
-      "horizons": {
-        "2026-12-26": {
-          "first_period": 1,
-          "last_period": 96,
-          "periods": 96
-        }
-      },
-      "internal_missing_periods": 0,
-      "rows": 192,
-      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
-      "status": "validated_published_horizon"
-    },
-    {
-      "file": "marginalpibc_2026122601.2",
-      "status": "not_published_404"
-    },
-    {
-      "file": "marginalpibc_2026122602.1",
-      "horizons": {
-        "2026-12-26": {
-          "first_period": 1,
-          "last_period": 96,
-          "periods": 96
-        }
-      },
-      "internal_missing_periods": 0,
-      "rows": 192,
-      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
-      "status": "validated_published_horizon"
-    },
-    {
-      "file": "marginalpibc_2026122602.2",
-      "status": "not_published_404"
-    },
-    {
-      "file": "marginalpibc_2026122603.1",
-      "horizons": {
-        "2026-12-26": {
-          "first_period": 49,
-          "last_period": 96,
-          "periods": 48
-        }
-      },
-      "internal_missing_periods": 0,
-      "rows": 96,
-      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
-      "status": "validated_published_horizon"
-    },
-    {
-      "file": "marginalpibc_2026122603.2",
-      "status": "not_published_404"
-    },
-    {
       "file": "marginalpibc_2026122701.1",
       "horizons": {
         "2026-12-27": {
@@ -110,7 +56,17 @@
     },
     {
       "file": "marginalpibc_2026122801.1",
-      "status": "not_published_404"
+      "horizons": {
+        "2026-12-28": {
+          "first_period": 1,
+          "last_period": 96,
+          "periods": 96
+        }
+      },
+      "internal_missing_periods": 0,
+      "rows": 192,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "validated_published_horizon"
     },
     {
       "file": "marginalpibc_2026122801.2",
@@ -118,7 +74,17 @@
     },
     {
       "file": "marginalpibc_2026122802.1",
-      "status": "not_published_404"
+      "horizons": {
+        "2026-12-28": {
+          "first_period": 1,
+          "last_period": 96,
+          "periods": 96
+        }
+      },
+      "internal_missing_periods": 0,
+      "rows": 192,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "validated_published_horizon"
     },
     {
       "file": "marginalpibc_2026122802.2",
@@ -126,7 +92,17 @@
     },
     {
       "file": "marginalpibc_2026122803.1",
-      "status": "not_published_404"
+      "horizons": {
+        "2026-12-28": {
+          "first_period": 49,
+          "last_period": 96,
+          "periods": 48
+        }
+      },
+      "internal_missing_periods": 0,
+      "rows": 96,
+      "scope": "Published horizon only; session-specific expected horizon and cancelled auctions not independently certified",
+      "status": "validated_published_horizon"
     },
     {
       "file": "marginalpibc_2026122803.2",
@@ -155,12 +131,36 @@
     {
       "file": "marginalpibc_2026122903.2",
       "status": "not_published_404"
+    },
+    {
+      "file": "marginalpibc_2026123001.1",
+      "status": "not_published_404"
+    },
+    {
+      "file": "marginalpibc_2026123001.2",
+      "status": "not_published_404"
+    },
+    {
+      "file": "marginalpibc_2026123002.1",
+      "status": "not_published_404"
+    },
+    {
+      "file": "marginalpibc_2026123002.2",
+      "status": "not_published_404"
+    },
+    {
+      "file": "marginalpibc_2026123003.1",
+      "status": "not_published_404"
+    },
+    {
+      "file": "marginalpibc_2026123003.2",
+      "status": "not_published_404"
     }
   ],
   "changed_source_files": 3,
-  "end": "2026-12-29",
+  "end": "2026-12-30",
   "health": {
-    "checked_at": "2026-12-28T22:41:49.884110+00:00",
+    "checked_at": "2026-12-29T20:08:59.497579+00:00",
     "completeness": "partial_or_unconfirmed",
     "empty_source_files": [
       "marginalpibc_2026100101.1",
@@ -172,12 +172,12 @@
     "execution": "success",
     "freshness": "current",
     "internal_gap_files": [],
-    "latest_auction_file_date": "2026-12-27",
+    "latest_auction_file_date": "2026-12-28",
     "missing_closed_date_sessions": [],
     "policy": "Freshness requires an auction file dated yesterday or later. This is our operational allowance, not a verified publisher deadline; expected auction horizons/cancellations remain unconfirmed.",
-    "required_auction_file_date": "2026-12-27"
+    "required_auction_file_date": "2026-12-28"
   },
   "requests": 24,
-  "start": "2026-12-26",
+  "start": "2026-12-27",
   "status": "completed_with_explicit_source_availability"
 }
